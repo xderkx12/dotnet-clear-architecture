@@ -1,0 +1,11 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\CompanyName.SolutionName.Api",
+    "\\CompanyName.SolutionName.Api\\Properties",
+    "\\CompanyName.SolutionName.Infrastructure\\Data",
+    "\\CompanyName.SolutionName.Infrastructure\\Data\\Configurations"
+  ],
+  "SelectedNode": "\\CompanyName.SolutionName.Api\\Program.cs",
+  "PreviewInSolutionExplorer": false
+}
